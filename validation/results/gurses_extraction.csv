@@ -1,0 +1,6 @@
+quantity,this_code,paper,source
+"C_W (pJ/K), Eq. 35 from G and the 56.8 kHz bandwidth",439.9177124194995,440.0,Sec. III
+"Delta T_pi (K), Eq. 12",14.065817409766456,,derived
+"G_SS^(1) (uW/K), Eq. 36 in closed form",4.578266850068775,4.57,Sec. III
+"G_SS^(1) (uW/K), Eq. 38 approximation",3.5446219382321607,,not stated
+nearest-neighbour ratio 3R / (4R + R_SS),0.16932907348242807,0.16932907348242812,P_pi / P_pi^(1)

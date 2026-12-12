@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshtherm"
+version = "0.1.0"
+description = "Thermal crosstalk to quantum-task error for programmable photonic meshes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "soumitri27"}]
+dependencies = ["numpy>=1.24", "scipy>=1.9", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+meshtherm = "meshtherm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["meshtherm*"]
+
+[tool.setuptools.package-data]
+"meshtherm.presets" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

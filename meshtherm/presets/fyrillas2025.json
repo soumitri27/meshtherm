@@ -1,0 +1,40 @@
+{
+  "name": "fyrillas2025",
+  "source": "Fyrillas et al., arXiv:2506.05988v1: Appendix A text, Table 1 and the Fig. 8 inset (silicon nitride mesh at 925 nm)",
+  "geometry": {
+    "pitch": 45.0,
+    "sub": 242.55,
+    "box": 4.0,
+    "core_w": 0.8,
+    "core_h": 0.15,
+    "clad": 3.3,
+    "air": 50.0,
+    "heater_w": 2.0,
+    "heater_h": 0.4,
+    "heater_gap": 1.7,
+    "n_strips": 3,
+    "strip_pitch": 5.0,
+    "trench_w": 10.0,
+    "trench_depth": 200.0,
+    "margin": 13.5
+  },
+  "k": {
+    "substrate": 130.0,
+    "oxide": 1.4,
+    "core": 30.0,
+    "heater": 200.0,
+    "air": 0.03
+  },
+  "wavelength_nm": 925.0,
+  "dn_dT": 2.056e-5,
+  "notes": {
+    "pitch": "Appendix A: 'The distance between neighboring waveguides is 45 um'. The Fig. 8 inset shows a 33 um mesa and a 10 um trench (43 um period); Fig. 1b labels 30 um. The text value is used.",
+    "sub": "Total device thickness 250 um (Appendix A) minus 7.45 um of oxide (4 + 0.15 + 3.3 um from the Fig. 8 inset).",
+    "heater_gap": "Fig. 8 inset: 1.7 um from the core top to the heater bottom; heaters 2 um wide, 400 nm thick, 5 um pitch (Appendix A).",
+    "trench_depth": "Appendix A: 200 um deep, etched through the oxide into the silicon, air-filled, centred between waveguides.",
+    "margin": "Not stated. Read from the Fig. 8 left panel: the outer waveguides sit about 0.3 pitch from the domain edges.",
+    "air": "Fig. 8 inset: 50 um of air above the oxide, conduction only (Appendix A).",
+    "k": "Table 1, W/(m K): Si 130, SiO2 1.4, SiN 30, Al alloy 200, air 0.03.",
+    "dn_dT": "Derived, not stated: Appendix A gives 2 pi on the 5 mm phase shifter with a 9 K waveguide rise at 925 nm, so dn_eff/dT = 925e-9 / (5e-3 * 9) = 2.056e-5 per K."
+  }
+}
