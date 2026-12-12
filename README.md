@@ -12,8 +12,8 @@ has not been compared with a measured chip.
 
 ## Results
 
-The numbers in this section come from `meshtherm sweep --out examples`, which takes about two and a half
-minutes on a laptop. The run covers a 6-mode mesh in the silicon nitride stack of Fyrillas et al.
+The numbers in this section come from `meshtherm sweep --out examples`, which takes a few minutes on a
+laptop. The run covers a 6-mode mesh in the silicon nitride stack of Fyrillas et al.
 ([arXiv:2506.05988](https://arxiv.org/abs/2506.05988)) at 925 nm: pitches from 25 to 60 um, trench
 depths from 0 to 200 um, and 100 Haar-random target unitaries per layout. The simulated chip's insulated
 side walls sit 300 um outside the outer waveguides (see [Domain width](docs/theory.md#6-domain-width)).
